@@ -1,0 +1,9 @@
+{
+  "schema_name": "capability_registry",
+  "version": "1.0.0",
+  "schema_path": "capabilities/capability_registry.schema.json",
+  "schema_sha256_file": "capabilities/capability_registry.schema.json.sha256",
+  "subsystem": "S1",
+  "status": "ACTIVE",
+  "governance_lock": "SUBSYSTEM_ARCHITECTURE_LOCK_v1.0"
+}

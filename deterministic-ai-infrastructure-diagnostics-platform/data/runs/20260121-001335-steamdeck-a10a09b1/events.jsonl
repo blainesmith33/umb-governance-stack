@@ -1,0 +1,5 @@
+{"ts_utc":"2026-01-21T00:13:35Z","event":"RUN_START","run_id":"20260121-001335-steamdeck-a10a09b1"}
+{"ts_utc":"2026-01-21T00:13:35Z","event":"SESSION_OPEN","run_id":"20260121-001335-steamdeck-a10a09b1","data":{"run_dir":"data/runs/20260121-001335-steamdeck-a10a09b1"}}
+{"ts_utc":"2026-01-21T00:16:53Z","event":"CAPABILITY_START","run_id":"20260121-001335-steamdeck-a10a09b1","data":{"capability_id":"FILESYSTEM_REPAIR_FSCK","dry_run":true,"allow_sudo":false}}
+{"ts_utc":"2026-01-21T00:16:53Z","event":"RUN_START","run_id":"20260121-001335-steamdeck-a10a09b1"}
+{"ts_utc":"2026-01-21T00:16:53Z","event":"ERROR","run_id":"20260121-001335-steamdeck-a10a09b1","data":{"message":"'ExecutionTranscript' object has no attribute 'write'","capability_id":"FILESYSTEM_REPAIR_FSCK"}}

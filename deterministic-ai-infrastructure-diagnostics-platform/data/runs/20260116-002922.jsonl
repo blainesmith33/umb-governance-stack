@@ -1,0 +1,2 @@
+{"timestamp": "2026-01-16T00:29:22.674884Z", "event": "capability", "name": "BATTERY_STATUS"}
+{"timestamp": "2026-01-16T00:29:48.353690Z", "event": "approval", "capability": "BATTERY_STATUS", "decision": "SKIP"}

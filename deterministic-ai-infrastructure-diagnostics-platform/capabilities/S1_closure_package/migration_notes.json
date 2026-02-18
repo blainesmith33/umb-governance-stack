@@ -1,0 +1,7 @@
+[
+  {
+    "capability_id": "SYSTEM_INFO_COLLECT",
+    "step_id": "collect_memory_cpu",
+    "note": "split shell compound into two steps; updated evidence ids"
+  }
+]

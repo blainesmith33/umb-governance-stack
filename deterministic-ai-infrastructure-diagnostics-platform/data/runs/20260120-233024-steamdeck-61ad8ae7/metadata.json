@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-01-20T23:30:24Z",
+  "engine": {
+    "name": "ai-agent",
+    "version": "dev"
+  },
+  "mode": "DRY_RUN",
+  "policy": {
+    "name": "approval_policy.json",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "registry": {
+    "path": "capabilities/capability_registry.v2.json",
+    "sha256": "285ba8aabfa854d30cfd67e94ea31875264d12618df0a2cd12078ea3414b2055"
+  },
+  "run_id": "20260120-233024-steamdeck-61ad8ae7",
+  "schema_version": "1.0",
+  "target": {
+    "label": "steamdeck",
+    "type": "LOCAL"
+  }
+}

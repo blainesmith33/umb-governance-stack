@@ -1,0 +1,66 @@
+/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/ai-lab-infrastructure-program
+├── charter
+├── cross_project_interfaces
+│   └── daidp
+├── CURRENT_STATE.txt
+├── data
+│   ├── artifacts
+│   └── runs
+├── documentation
+│   └── UNIVERSAL_HANDOFF_TEMPLATE_MASTER_v5.md
+├── facility
+│   ├── cooling_envelope
+│   ├── expansion_constraints
+│   ├── physical_security
+│   ├── power_envelope
+│   ├── S2_facility_requirements
+│   │   └── S2_FACILITY_REQUIREMENTS_AND_SITE_ENVELOPE.md
+│   ├── S3_power_and_cooling_architecture
+│   │   └── S3_POWER_AND_COOLING_ARCHITECTURE.md
+│   └── site_requirements
+├── financial_model
+│   └── S5_financial_modeling_discipline
+│       └── S5_FINANCIAL_MODELING_DISCIPLINE.md
+├── governance
+│   └── S1_phase_architecture_definition
+│       └── S1_PHASE_ARCHITECTURE_DEFINITION.md
+├── grants
+│   ├── alignment
+│   ├── evidence
+│   ├── S6_grant_strategy_and_alignment
+│   │   └── S6_GRANT_STRATEGY_AND_ALIGNMENT_FRAMEWORK.md
+│   └── strategy
+├── hardware_architecture
+│   ├── phase_alignment
+│   ├── S4_hardware_architecture_trajectory
+│   │   └── S4_HARDWARE_ARCHITECTURE_TRAJECTORY.md
+│   ├── trajectory_models
+│   └── validation_protocols
+├── intellectual_property
+│   └── S7_ip_and_disclosure_governance
+│       └── S7_IP_AND_DISCLOSURE_GOVERNANCE.md
+├── logs
+│   └── project_index_tree_20260215T164519Z.txt
+├── milestones
+├── operations
+│   └── S8_operations_and_lab_governance
+│       └── S8_OPERATIONS_AND_LAB_GOVERNANCE.md
+├── phases
+│   ├── phase_1
+│   │   └── PHASE_1_INFRASTRUCTURE_BASELINE.md
+│   ├── phase_2
+│   │   └── PHASE_2_CONTROLLED_SCALING.md
+│   └── phase_3_end_state
+│       └── PHASE_3_ARCHITECTURE_DECLARATION.md
+├── project_index
+│   ├── S0_MASTER_INDEX.md
+│   └── SUBSYSTEM_REGISTRY_SNAPSHOT.md
+├── risk_register
+│   └── S10_risk_model_and_failure_containment
+│       └── S10_RISK_MODEL_AND_FAILURE_CONTAINMENT_ARCHITECTURE.md
+├── schemas
+└── validation
+    └── S9_validation_and_benchmarking_framework
+        └── S9_VALIDATION_AND_BENCHMARKING_FRAMEWORK.md
+
+46 directories, 18 files

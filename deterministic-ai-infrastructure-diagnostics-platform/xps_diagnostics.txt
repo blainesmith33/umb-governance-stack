@@ -1,0 +1,246 @@
+=== AI DIAGNOSTIC SNAPSHOT ===
+UTC Time:   2026-01-23T23:19:56+00:00
+Local Time: 2026-01-23T16:19:56
+Target:     local
+
+
+=== UPTIME ===
+ 16:19:55 up 35 min,  1 user,  load average: 1.58, 0.97, 0.53
+
+=== MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       3.6Gi       6.6Gi       192Mi       4.8Gi        10Gi
+Swap:          7.2Gi          0B       7.2Gi
+
+=== DISK ===
+Filesystem      Size  Used Avail Use% Mounted on
+dev             7.3G     0  7.3G   0% /dev
+run             7.3G  2.3M  7.3G   1% /run
+efivarfs        148K   42K  102K  29% /sys/firmware/efi/efivars
+/dev/nvme0n1p4  5.0G  3.4G  1.5G  70% /
+/dev/nvme0n1p6  230M   34M  180M  16% /var
+overlay         230M   34M  180M  16% /etc
+tmpfs           7.3G   65M  7.2G   1% /dev/shm
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p8  1.9T   44G  1.8T   3% /home
+tmpfs           7.3G   71M  7.2G   1% /tmp
+tmpfs           1.5G  4.3M  1.5G   1% /run/user/1000
+
+=== CPU ===
+Architecture:                         x86_64
+CPU op-mode(s):                       32-bit, 64-bit
+Address sizes:                        44 bits physical, 48 bits virtual
+Byte Order:                           Little Endian
+CPU(s):                               8
+On-line CPU(s) list:                  0-7
+Vendor ID:                            AuthenticAMD
+Model name:                           AMD Custom APU 0932
+CPU family:                           23
+Model:                                145
+Thread(s) per core:                   2
+Core(s) per socket:                   4
+Socket(s):                            1
+Stepping:                             0
+Frequency boost:                      enabled
+CPU(s) scaling MHz:                   65%
+CPU max MHz:                          3501.0000
+CPU min MHz:                          400.0000
+BogoMIPS:                             5601.06
+Flags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip rdpid overflow_recov succor smca sev sev_es
+Virtualization:                       AMD-V
+L1d cache:                            128 KiB (4 instances)
+L1i cache:                            128 KiB (4 instances)
+L2 cache:                             2 MiB (4 instances)
+L3 cache:                             4 MiB (1 instance)
+NUMA node(s):                         1
+NUMA node0 CPU(s):                    0-7
+Vulnerability Gather data sampling:   Not affected
+Vulnerability Itlb multihit:          Not affected
+Vulnerability L1tf:                   Not affected
+Vulnerability Mds:                    Not affected
+Vulnerability Meltdown:               Not affected
+Vulnerability Mmio stale data:        Not affected
+Vulnerability Reg file data sampling: Not affected
+Vulnerability Retbleed:               Mitigation; untrained return thunk; SMT enabled with STIBP protection
+Vulnerability Spec rstack overflow:   Mitigation; Safe RET
+Vulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:             Mitigation; Retpolines; IBPB conditional; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                  Not affected
+Vulnerability Tsx async abort:        Not affected
+
+=== TOP ===
+top - 16:19:55 up 35 min,  1 user,  load average: 1.58, 0.97, 0.53
+Tasks: 324 total, 1 running, 322 sleep, 0 d-sleep, 0 stopped, 1 zombie
+%Cpu(s):  1.1 us,  2.2 sy,  0.0 ni, 94.6 id,  0.0 wa,  1.1 hi,  1.1 si,  0.0 st 
+MiB Mem :  14809.5 total,   6733.3 free,   3718.1 used,   4876.6 buff/cache     
+MiB Swap:   7404.5 total,   7404.5 free,      0.0 used.  11091.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   4415 deck      20   0 5523664 452720 348500 S   8.7   3.0   0:22.01 steamwe+
+      1 root      20   0   23200  14532   9796 S   0.0   0.1   0:03.23 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     16 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+
+=== ERRORS ===
+Jan 23 15:44:47 steamdeck kernel: hub 4-0:1.0: config failed, hub doesn't have any ports! (err -19)
+Jan 23 15:44:47 steamdeck kernel: i2c_designware AMDI0010:00: i2c_dw_handle_tx_abort: lost arbitration
+Jan 23 15:44:48 steamdeck kernel: i2c_designware AMDI0010:00: i2c_dw_handle_tx_abort: lost arbitration
+Jan 23 15:44:48 steamdeck systemd[1]: Failed to activate swap Swap.
+░░ Subject: A start job for unit home-swapfile.swap has failed
+░░ Defined-By: systemd
+░░ Support: https://lists.freedesktop.org/mailman/listinfo/systemd-devel
+░░ 
+░░ A start job for unit home-swapfile.swap has finished with a failure.
+░░ 
+░░ The job identifier is 117 and the job result is failed.
+Jan 23 15:44:52 steamdeck kernel: Bluetooth: hci0: Frame reassembly failed (-84)
+Jan 23 15:44:51 steamdeck systemd[1]: Failed to start Jupiter Controller Firmware Update Service.
+░░ Subject: A start job for unit jupiter-controller-update.service has failed
+░░ Defined-By: systemd
+░░ Support: https://lists.freedesktop.org/mailman/listinfo/systemd-devel
+░░ 
+░░ A start job for unit jupiter-controller-update.service has finished with a failure.
+░░ 
+░░ The job identifier is 196 and the job result is failed.
+Jan 23 15:44:52 steamdeck systemd[1429]: steamos-manager.service: Failed to load environment files: No such file or directory
+Jan 23 15:44:52 steamdeck systemd[1429]: Failed to start SteamOS Manager Daemon.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: https://lists.freedesktop.org/mailman/listinfo/systemd-devel
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 123 and the job result is failed.
+Jan 23 15:44:53 steamdeck NetworkManager[1142]: <error> [1769208293.0836] iwd-manager[0x557acfbd1350]: IWD device named wlan0 is not a Wifi device
+Jan 23 15:44:54 steamdeck systemd[1429]: Timed out starting plasma-remotecontrollers.service.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: https://lists.freedesktop.org/mailman/listinfo/systemd-devel
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 120 and the job result is timeout.
+Jan 23 15:44:54 steamdeck wireplumber[1918]: spa.alsa: Failed to enable UCM device Speaker
+Jan 23 15:44:59 steamdeck bluetoothd[1024]: src/adv_monitor.c:btd_adv_monitor_power_down() Unexpected NULL btd_adv_monitor_manager object upon power down
+Jan 23 15:54:21 steamdeck wireplumber[1918]: spa.alsa: Failed to enable UCM device Speaker
+Jan 23 15:54:22 steamdeck bluetoothd[1024]: src/device.c:device_connect_le() ATT bt_io_connect(CA:D5:02:BD:84:A4): connect to CA:D5:02:BD:84:A4: No route to host (113)
+Jan 23 15:54:24 steamdeck org_kde_powerdevil[3644]: busno=10, sleep-multiplier =  2.00. Testing for supported feature 0x10 returned Error_Info[DDCRC_RETRIES in ddc_write_read_with_retry, causes: DDCRC_DDC_DATA(10)]
+
+=== BATTERY_UPOWER ===
+Device: /org/freedesktop/UPower/devices/battery_BAT1
+  native-path:          BAT1
+  model:                VDL
+  serial:               SEBO34784585mno
+  power supply:         yes
+  updated:              Fri 23 Jan 2026 04:18:36 PM MST (80 seconds ago)
+  has history:          yes
+  has statistics:       yes
+  battery
+    present:             yes
+    rechargeable:        yes
+    state:               fully-charged
+    warning-level:       none
+    energy:              49.1567 Wh
+    energy-empty:        0 Wh
+    energy-full:         49.1567 Wh
+    energy-full-design:  50.0778 Wh
+    energy-rate:         0 W
+    voltage:             8.826 V
+    charge-cycles:       N/A
+    percentage:          100%
+    capacity:            98.1607%
+    icon-name:          'battery-full-charged-symbolic'
+
+Device: /org/freedesktop/UPower/devices/line_power_ACAD
+  native-path:          ACAD
+  power supply:         yes
+  updated:              Fri 23 Jan 2026 03:44:59 PM MST (2097 seconds ago)
+  has history:          no
+  has statistics:       no
+  line-power
+    warning-level:       none
+    online:              yes
+    icon-name:          'ac-adapter-symbolic'
+
+Device: /org/freedesktop/UPower/devices/mouse_hidpp_battery_0
+  native-path:          hidpp_battery_0
+  model:                Gaming Mouse G900
+  serial:               40-52-72-9f
+  power supply:         no
+  updated:              Fri 23 Jan 2026 04:19:47 PM MST (9 seconds ago)
+  has history:          yes
+  has statistics:       yes
+  mouse
+    present:             yes
+    rechargeable:        yes
+    state:               discharging
+    warning-level:       none
+    percentage:          75%
+    icon-name:          'battery-full-symbolic'
+
+Device: /org/freedesktop/UPower/devices/keyboard_dev_CA_D5_02_BD_84_A4
+  native-path:          /org/bluez/hci0/dev_CA_D5_02_BD_84_A4
+  model:                G915 KEYBOARD
+  serial:               CA:D5:02:BD:84:A4
+  power supply:         no
+  updated:              Fri 23 Jan 2026 04:16:17 PM MST (219 seconds ago)
+  has history:          yes
+  has statistics:       no
+  keyboard
+    present:             yes
+    rechargeable:        no
+    state:               unknown
+    warning-level:       none
+    percentage:          100%
+    icon-name:          'battery-missing-symbolic'
+
+Device: /org/freedesktop/UPower/devices/DisplayDevice
+  power supply:         yes
+  updated:              Fri 23 Jan 2026 03:44:59 PM MST (2097 seconds ago)
+  has history:          no
+  has statistics:       no
+  battery
+    present:             yes
+    state:               fully-charged
+    warning-level:       none
+    energy:              49.1567 Wh
+    energy-full:         49.1567 Wh
+    energy-rate:         0 W
+    charge-cycles:       N/A
+    percentage:          100%
+    icon-name:          'battery-full-charged-symbolic'
+
+Daemon:
+  daemon-version:  0.99.15
+  on-battery:      no
+  lid-is-closed:   no
+  lid-is-present:  yes
+  critical-action: PowerOff
+
+=== BATTERY_ACPI ===
+acpi not installed
+
+=== POWER_SUPPLIES ===
+total 0
+lrwxrwxrwx 1 root root 0 Jan 23 15:44 ACAD -> ../../devices/platform/ACPI0003:00/power_supply/ACAD
+lrwxrwxrwx 1 root root 0 Jan 23 15:44 BAT1 -> ../../devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT1
+lrwxrwxrwx 1 root root 0 Jan 23 15:54 hidpp_battery_0 -> ../../devices/pci0000:00/0000:00:08.1/0000:04:00.3/usb1/1-1/1-1.2/1-1.2:1.2/0003:046D:C539.0006/0003:046D:4053.0009/power_supply/hidpp_battery_0
+
+=== BATTERY_CAPACITY ===
+100
+
+=== BATTERY_STATUS ===
+Full
+
+=== BATTERY_FULL_VS_DESIGN ===

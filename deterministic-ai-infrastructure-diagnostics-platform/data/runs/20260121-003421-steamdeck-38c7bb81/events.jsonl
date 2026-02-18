@@ -1,0 +1,7 @@
+{"ts_utc":"2026-01-21T00:34:21Z","event":"RUN_START","run_id":"20260121-003421-steamdeck-38c7bb81"}
+{"ts_utc":"2026-01-21T00:34:21Z","event":"SESSION_OPEN","run_id":"20260121-003421-steamdeck-38c7bb81","data":{"run_dir":"data/runs/20260121-003421-steamdeck-38c7bb81"}}
+{"ts_utc":"2026-01-21T00:36:53Z","event":"CAPABILITY_START","run_id":"20260121-003421-steamdeck-38c7bb81","data":{"capability_id":"SYSTEM_INFO_COLLECT","dry_run":true,"allow_sudo":false}}
+{"ts_utc":"2026-01-21T00:36:53Z","event":"RUN_START","run_id":"20260121-003421-steamdeck-38c7bb81"}
+{"ts_utc":"2026-01-21T00:36:53Z","event":"capability","run_id":"20260121-003421-steamdeck-38c7bb81","data":{"name":"SYSTEM_INFO_COLLECT"}}
+{"ts_utc":"2026-01-21T00:36:57Z","event":"approval","run_id":"20260121-003421-steamdeck-38c7bb81","data":{"capability":"SYSTEM_INFO_COLLECT","decision":"RUN"}}
+{"ts_utc":"2026-01-21T00:36:57Z","event":"ERROR","run_id":"20260121-003421-steamdeck-38c7bb81","data":{"message":"too many values to unpack (expected 2)","capability_id":"SYSTEM_INFO_COLLECT"}}

@@ -1,0 +1,66 @@
+DAIDP (ai-agent) — CURRENT STATE SNAPSHOT
+Authoritative: operational reality as of 2026-02-14.
+Purpose: quick reference for funding, planning, and integration decisions.
+
+1) What exists today (components)
+- Core agent orchestration and analysis entrypoints: agent.py, analyze.py, analyze/ package.
+- Diagnostics collection script: collect_diagnostics.py.
+- Capability system:
+  - capability_registry.json (+ schema) and OS-specific capability modules: linux.py, linux_steamos.py, windows.py.
+  - approval policy + contracts + schemas: approval_policy.json, approval_contract.json, approval_record.schema.json.
+  - registry tooling: capabilities/registry.py and tools/validate_capabilities.py.
+- Deterministic execution + governance layer:
+  - execution/policy_gate.py, safety.py, approval.py, transcript.py, logger.py.
+  - run artifact builder: execution/run_artifact.py.
+  - execution/run_artifacts JSON schemas and README.
+- Planning layer:
+  - planner/cli.py (argparse CLI) and planner/materialize_plan.py.
+  - plans/execution-plan-v1 (plan format placeholder/content).
+- Local model integration / vendor stack:
+  - vendor/llama.cpp included (with build artifacts present).
+  - models/main.log present (model runtime logging).
+- Documentation/constraints artifacts:
+  - SAFETY_CONSTITUTION.md, EXECUTION_REMOTE_OPS.md, PROJECT_CONTEXT.md.
+- Run evidence artifacts already captured:
+  - data/runs/ includes timestamped .log, .jsonl, and per-run directories containing events.jsonl, metadata.json, transcript.log.
+
+2) What it can do today (observable behavior)
+- Capture diagnostic evidence and produce run artifacts/logs (data/runs/* including transcripts and events).
+- Validate and resolve capabilities from a registry, with explicit approval policy/contract structure.
+- Gate execution through a policy layer with safety/approval enforcement and transcript logging.
+- Materialize/handle an execution plan via planner CLI (python -m planner.cli).
+- Integrate with local inference stack (llama.cpp present; exact model invocation path to be re-verified).
+
+3) What is experimental / incomplete
+- Windows and cross-host (remote) execution appears partially implemented but needs re-validation (EXECUTION_REMOTE_OPS.md exists).
+- Benchmarks/reproducibility harness not formalized as a first-class test suite in this repo (runs exist, but structured benchmarking artifacts not yet centralized).
+- Project naming/charter alignment: DAIDP framing is now authoritative; internal docs may still reflect older “AI agent/diagnostician” naming and should be normalized.
+
+4) Biggest current blockers
+- Hardware constraints: Steam Deck limits local inference throughput and cross-OS validation capacity.
+- Project has been inactive for months; first step is re-establishing “known-good run” and documenting reproducible execution baseline.
+- Project boundary clarity across the larger workspace is now solved via /home/deck/ai-computer-diagnostician/PROJECT_INDEX.txt, but the DAIDP-specific funding/testbed narrative needs to be anchored to measurable benchmarks.
+
+5) Evidence of seriousness (artifacts)
+- Existing run captures: data/runs/ with events.jsonl, metadata.json, transcript.log per run.
+- Formal capability registry + schema validation and OS-specific capability modules.
+- Explicit approval policy and record schema.
+- Dedicated execution governance modules (policy gate, safety checks, approval, transcripts).
+- Run artifact schema suite under schemas/run_artifacts/ with README.
+
+6) Next 1–3 concrete milestones
+- M1 (Re-baseline): Reproduce a known-good local run on Steam Deck and record:
+  - exact command(s) used,
+  - output artifacts produced,
+  - any failures, and
+  - determinism expectations for reruns.
+- M2 (Benchmark anchor): Define a minimal benchmark protocol using existing run artifacts:
+  - one “diagnostic collection” benchmark,
+  - one “planning/materialize” benchmark,
+  - one “dry-run execution gate” benchmark.
+- M3 (Hardware constraints evidence): Capture empirical constraints data tied to M2 benchmarks:
+  - runtime, CPU/GPU utilization (if available),
+  - memory pressure,
+  - thermal throttling observations,
+  and store as funding-ready evidence inputs.
+

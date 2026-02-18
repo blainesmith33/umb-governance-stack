@@ -1,0 +1,510 @@
+=== UPTIME ===
+ 14:18:03 up 9 days, 22:44,  2 users,  load average: 0.40, 0.53, 0.53
+
+=== MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.2Gi       2.7Gi       1.0Gi       420Mi       4.2Gi       4.5Gi
+Swap:          4.0Gi       2.0Gi       2.0Gi
+
+=== DISK ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           743M  2.5M  740M   1% /run
+/dev/nvme0n1p2  234G   36G  187G  16% /
+tmpfs           3.7G  887M  2.8G  24% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           743M  152K  743M   1% /run/user/1000
+
+=== CPU ===
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i7-7500U CPU @ 2.70GHz
+CPU family:                              6
+Model:                                   142
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                9
+CPU(s) scaling MHz:                      91%
+CPU max MHz:                             3500.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                5799.77
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                512 KiB (2 instances)
+L3 cache:                                4 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Vulnerable
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             KVM: Mitigation: Split huge pages
+Vulnerability L1tf:                      Mitigation; PTE Inversion; VMX conditional cache flushes, SMT vulnerable
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Mitigation; Microcode
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+=== TOP ===
+top - 14:18:03 up 9 days, 22:44,  2 users,  load average: 0.40, 0.53, 0.53
+Tasks: 287 total,   1 running, 286 sleeping,   0 stopped,   0 zombie
+%Cpu(s): 15.1 us,  5.7 sy,  0.0 ni, 79.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7421.6 total,   1041.6 free,   2815.0 used,   4287.5 buff/cache     
+MiB Swap:   4096.0 total,   2052.3 free,   2043.7 used.   4606.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   1451 kimberly  20   0 4762364 172548 101696 S  15.4   2.3 284:21.84 gnome-s+
+  93562 kimberly  20   0   14500   5604   3452 R  15.4   0.1   0:00.05 top
+     18 root      20   0       0      0      0 I   7.7   0.0   5:09.98 rcu_pre+
+    642 message+  20   0   12452   6700   4240 S   7.7   0.1  44:03.58 dbus-da+
+   3268 kimberly  20   0   47.3g 297536  58936 S   7.7   3.9 229:30.91 steamwe+
+      1 root      20   0   23688  11984   7604 S   0.0   0.2   1:16.24 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.27 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+
+=== ERRORS ===
+Jan 07 15:33:53 XPS-13-9360 kernel: x86/cpu: SGX disabled or unsupported by BIOS.
+Jan 07 15:33:53 XPS-13-9360 kernel: psmouse serio1: synaptics: Unable to initialize device.
+Jan 07 15:33:57 XPS-13-9360 bluetoothd[907]: profiles/sap/server.c:sap_server_register() Sap driver initialization failed.
+Jan 07 15:33:57 XPS-13-9360 bluetoothd[907]: sap-server: Operation not permitted (1)
+Jan 07 15:33:59 XPS-13-9360 gdm-autologin][1241]: gkr-pam: couldn't unlock the login keyring.
+Jan 07 15:33:59 XPS-13-9360 gdm3[1231]: Gdm: on_display_added: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+Jan 07 15:33:59 XPS-13-9360 gdm3[1231]: Gdm: on_display_removed: assertion 'GDM_IS_REMOTE_DISPLAY (display)' failed
+Jan 07 15:33:59 XPS-13-9360 systemd[1249]: Failed to start app-gnome-gnome\x2dkeyring\x2dpkcs11-1433.scope - Application launched by gnome-session-binary.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 284 and the job result is failed.
+Jan 07 15:33:59 XPS-13-9360 systemd[1249]: Failed to start app-gnome-gnome\x2dkeyring\x2dssh-1438.scope - Application launched by gnome-session-binary.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 288 and the job result is failed.
+Jan 07 15:34:01 XPS-13-9360 systemd[1249]: Failed to start app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-1662.scope - Application launched by gnome-session-binary.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 323 and the job result is failed.
+Jan 07 15:34:03 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 184 and the job result is failed.
+Jan 07 15:34:04 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 633 and the job result is failed.
+Jan 07 15:34:04 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 660 and the job result is failed.
+Jan 07 15:34:04 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 687 and the job result is failed.
+Jan 07 15:34:05 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 767 and the job result is failed.
+Jan 07 15:34:05 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 794 and the job result is failed.
+Jan 07 15:34:05 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 821 and the job result is failed.
+Jan 09 04:30:51 XPS-13-9360 kernel: pcieport 0000:00:1d.0: AER:   Error of this Agent is reported first
+Jan 09 20:22:12 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 1476 and the job result is failed.
+Jan 09 20:22:13 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 1503 and the job result is failed.
+Jan 09 20:22:13 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 1530 and the job result is failed.
+Jan 09 20:22:13 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 1557 and the job result is failed.
+Jan 09 20:22:13 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 1584 and the job result is failed.
+Jan 09 20:22:14 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 1611 and the job result is failed.
+Jan 10 16:47:00 XPS-13-9360 systemd[1]: Failed to start ssh.service - OpenBSD Secure Shell server.
+░░ Subject: A start job for unit ssh.service has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit ssh.service has finished with a failure.
+░░ 
+░░ The job identifier is 53447 and the job result is failed.
+Jan 10 16:47:00 XPS-13-9360 systemd[1]: Failed to start ssh.service - OpenBSD Secure Shell server.
+░░ Subject: A start job for unit ssh.service has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit ssh.service has finished with a failure.
+... (clipped) ...
+Jan 10 21:06:22 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 10 21:06:27 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 10 21:06:52 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 10 21:06:57 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 11 20:52:30 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 11 20:52:35 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 11 20:53:00 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 11 20:53:05 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 11 20:53:30 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 11 20:53:35 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 11 20:54:00 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 11 20:54:05 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 11 20:54:30 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 11 20:54:35 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 11 20:55:00 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 11 20:55:05 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 12 18:15:24 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 2809 and the job result is failed.
+Jan 12 18:15:25 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 2836 and the job result is failed.
+Jan 12 18:15:25 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 2863 and the job result is failed.
+Jan 12 18:15:25 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 2890 and the job result is failed.
+Jan 12 18:15:25 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 2917 and the job result is failed.
+Jan 12 18:15:26 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 2944 and the job result is failed.
+Jan 15 15:32:48 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 15:32:53 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 15:33:18 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 15:33:23 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 15:33:48 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 15:33:53 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 15:34:18 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 15:34:23 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 15:34:48 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 15:34:53 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 15:35:18 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 15:35:23 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 16:59:52 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 3809 and the job result is failed.
+Jan 15 16:59:52 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 3836 and the job result is failed.
+Jan 15 16:59:52 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 3863 and the job result is failed.
+Jan 15 16:59:53 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 3890 and the job result is failed.
+Jan 15 16:59:53 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 3917 and the job result is failed.
+Jan 15 16:59:53 XPS-13-9360 systemd[1249]: Failed to start tracker-miner-fs-3.service - Tracker file system data miner.
+░░ Subject: A start job for unit UNIT has failed
+░░ Defined-By: systemd
+░░ Support: http://www.ubuntu.com/support
+░░ 
+░░ A start job for unit UNIT has finished with a failure.
+░░ 
+░░ The job identifier is 3944 and the job result is failed.
+Jan 15 17:10:02 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 17:10:07 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 17:10:32 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 17:10:37 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 17:11:02 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 17:11:07 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 17:11:32 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 17:11:37 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 17:12:02 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 17:12:07 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 17:12:32 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 15 17:12:37 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 15 20:28:15 XPS-13-9360 kernel: pcieport 0000:00:1d.0: AER:   Error of this Agent is reported first
+Jan 16 19:50:39 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:46:29 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:46:34 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 16 21:46:59 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:47:04 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 16 21:47:29 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:47:34 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 16 21:47:59 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:48:04 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 16 21:48:29 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:48:34 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+Jan 16 21:48:59 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:ioctl_is_connected() Can't get HIDP connection info
+Jan 16 21:49:04 XPS-13-9360 bluetoothd[907]: profiles/input/device.c:control_connect_cb() connect to 34:88:5D:3D:F2:DE: Host is down (112)
+
+=== BATTERY_UPOWER ===
+Device: /org/freedesktop/UPower/devices/battery_BAT0
+  native-path:          BAT0
+  vendor:               SMP
+  model:                DELL TP1GT61
+  serial:               1572
+  power supply:         yes
+  updated:              Sat 17 Jan 2026 02:17:57 PM MST (6 seconds ago)
+  has history:          yes
+  has statistics:       yes
+  battery
+    present:             yes
+    rechargeable:        yes
+    state:               pending-charge
+    warning-level:       none
+    energy:              0 Wh
+    energy-empty:        0 Wh
+    energy-full:         1.5504 Wh
+    energy-full-design:  59.9944 Wh
+    energy-rate:         0.0076 W
+    voltage:             7.612 V
+    charge-cycles:       N/A
+    percentage:          0%
+    capacity:            2.58424%
+    technology:          lithium-polymer
+    icon-name:          'battery-caution-charging-symbolic'
+
+Device: /org/freedesktop/UPower/devices/line_power_AC
+  native-path:          AC
+  power supply:         yes
+  updated:              Wed 07 Jan 2026 03:33:56 PM MST (859447 seconds ago)
+  has history:          no
+  has statistics:       no
+  line-power
+    warning-level:       none
+    online:              yes
+    icon-name:          'ac-adapter-symbolic'
+
+Device: /org/freedesktop/UPower/devices/line_power_ucsi_source_psy_USBC000o001
+  native-path:          ucsi-source-psy-USBC000:001
+  power supply:         yes
+  updated:              Wed 07 Jan 2026 03:33:56 PM MST (859447 seconds ago)
+  has history:          no
+  has statistics:       no
+  line-power
+    warning-level:       none
+    online:              no
+    icon-name:          'ac-adapter-symbolic'
+
+Device: /org/freedesktop/UPower/devices/battery_hidpp_battery_25
+  native-path:          hidpp_battery_25
+  model:                MX Master
+  serial:               df:0e:1c:36:1a:c8
+  power supply:         no
+  updated:              Sat 17 Jan 2026 02:17:50 PM MST (13 seconds ago)
+  has history:          yes
+  has statistics:       yes
+  mouse
+    present:             yes
+    rechargeable:        yes
+    state:               discharging
+    warning-level:       none
+    battery-level:       normal
+    percentage:          55% (should be ignored)
+    icon-name:          'battery-low-symbolic'
+
+Device: /org/freedesktop/UPower/devices/battery_hid_34o88o5do3dof2ode_battery
+  native-path:          hid-34:88:5d:3d:f2:de-battery
+  model:                Logitech K810
+  serial:               34:88:5d:3d:f2:de
+  power supply:         no
+  updated:              Sat 17 Jan 2026 02:17:46 PM MST (17 seconds ago)
+  has history:          yes
+  has statistics:       yes
+  keyboard
+    present:             yes
+    rechargeable:        yes
+    state:               discharging
+    warning-level:       none
+    percentage:          75%
+    icon-name:          'battery-full-symbolic'
+
+Device: /org/freedesktop/UPower/devices/DisplayDevice
+  power supply:         yes
+  updated:              Sat 10 Jan 2026 09:03:52 PM MST (580451 seconds ago)
+  has history:          no
+  has statistics:       no
+  battery
+    present:             yes
+    state:               pending-charge
+    warning-level:       none
+    energy:              0 Wh
+    energy-full:         1.5504 Wh
+    energy-rate:         0.0076 W
+    charge-cycles:       N/A
+    percentage:          0%
+    icon-name:          'battery-caution-charging-symbolic'
+
+Daemon:
+  daemon-version:  1.90.3
+  on-battery:      no
+  lid-is-closed:   no
+  lid-is-present:  yes
+  critical-action: PowerOff
+
+=== BATTERY_ACPI ===
+acpi not installed
+
+=== POWER_SUPPLIES ===
+total 0
+lrwxrwxrwx 1 root root 0 Jan  7 19:51 AC -> ../../devices/platform/ACPI0003:00/power_supply/AC
+lrwxrwxrwx 1 root root 0 Jan  7 19:51 BAT0 -> ../../devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0A:00/power_supply/BAT0
+lrwxrwxrwx 1 root root 0 Jan 17 14:11 hid-34:88:5d:3d:f2:de-battery -> ../../devices/pci0000:00/0000:00:14.0/usb1/1-3/1-3:1.0/bluetooth/hci0/hci0:11/0005:046D:B319.0024/power_supply/hid-34:88:5d:3d:f2:de-battery
+lrwxrwxrwx 1 root root 0 Jan 17 14:11 hidpp_battery_25 -> ../../devices/virtual/misc/uhid/0005:046D:B012.0023/power_supply/hidpp_battery_25
+lrwxrwxrwx 1 root root 0 Jan  7 15:33 ucsi-source-psy-USBC000:001 -> ../../devices/platform/USBC000:00/power_supply/ucsi-source-psy-USBC000:001
+
+=== BATTERY_CAPACITY ===
+0
+
+=== BATTERY_STATUS ===
+Not charging
+
+=== BATTERY_FULL_VS_DESIGN ===

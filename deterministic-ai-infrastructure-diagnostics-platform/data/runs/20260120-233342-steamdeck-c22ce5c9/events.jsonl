@@ -1,0 +1,3 @@
+{"ts_utc":"2026-01-20T23:33:42Z","event":"RUN_START","run_id":"20260120-233342-steamdeck-c22ce5c9"}
+{"ts_utc":"2026-01-20T23:33:42Z","event":"SESSION_OPEN","run_id":"20260120-233342-steamdeck-c22ce5c9","data":{"run_dir":"data/runs/20260120-233342-steamdeck-c22ce5c9"}}
+{"ts_utc":"2026-01-20T23:35:19Z","event":"RUN_END","run_id":"20260120-233342-steamdeck-c22ce5c9","data":{"reason":"no_fixes"}}

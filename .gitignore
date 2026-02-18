@@ -1,0 +1,22 @@
+.Trash-1000/
+.Trash-1000/
+*.log
+*.tmp
+__pycache__/
+# removable-drive / desktop junk
+.Trash-1000/
+.DS_Store
+Thumbs.db
+
+# caches / logs
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.swp
+
+# common heavy dirs (adjust later)
+models/
+venv/
+.venv/
+node_modules/

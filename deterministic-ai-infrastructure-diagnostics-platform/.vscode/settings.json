@@ -1,0 +1,11 @@
+{
+  "files.watcherExclude": {
+    "**/__pycache__/**": true,
+    "**/*.pyc": true,
+    "**/xps_diagnostics.txt": true,
+    "**/suggested_fixes.txt": true
+  },
+  "search.exclude": {
+    "**/__pycache__/**": true
+  }
+}

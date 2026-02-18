@@ -1,0 +1,4 @@
+{"timestamp": "2026-01-18T18:29:07.443204Z", "event": "capability", "name": "BATTERY_STATUS"}
+{"timestamp": "2026-01-18T18:29:13.667257Z", "event": "approval", "capability": "BATTERY_STATUS", "decision": "RUN"}
+{"timestamp": "2026-01-18T18:29:13.667714Z", "event": "command", "command": "upower -d", "sudo": false, "dry_run": true, "result": "dry-run"}
+{"timestamp": "2026-01-18T18:29:13.668079Z", "event": "command", "command": "command -v acpi >/dev/null && acpi -V || true", "sudo": false, "dry_run": true, "result": "dry-run"}

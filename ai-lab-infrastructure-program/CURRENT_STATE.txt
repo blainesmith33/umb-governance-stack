@@ -1,0 +1,6 @@
+ALIP — AI Lab & Infrastructure Program
+CURRENT_STATE
+
+Repository snapshot: UNKNOWN
+Governance artifacts: IN PROGRESS
+Next action: initialize S0 Project Index content + baseline governance docs

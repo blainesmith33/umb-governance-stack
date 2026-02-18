@@ -1,0 +1,37 @@
+/run/media/deck/13db493a-8c30-43d0-bd41-a3e13c974521/ai-lab-infrastructure-program
+├── charter
+├── cross_project_interfaces
+│   └── daidp
+├── CURRENT_STATE.txt
+├── data
+│   ├── artifacts
+│   └── runs
+├── documentation
+├── facility
+│   ├── cooling_envelope
+│   ├── expansion_constraints
+│   ├── physical_security
+│   ├── power_envelope
+│   └── site_requirements
+├── financial_model
+├── governance
+├── grants
+│   ├── alignment
+│   ├── evidence
+│   └── strategy
+├── hardware_architecture
+│   ├── phase_alignment
+│   ├── trajectory_models
+│   └── validation_protocols
+├── intellectual_property
+├── logs
+├── milestones
+├── phases
+│   ├── phase_1
+│   ├── phase_2
+│   └── phase_3_end_state
+├── project_index
+├── risk_register
+└── schemas
+
+34 directories, 1 file

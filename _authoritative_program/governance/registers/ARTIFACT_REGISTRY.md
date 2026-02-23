@@ -37,4 +37,15 @@ Last Updated: 2026-02-22
 
 ---
 
+### UMB_MODEL_BEHAVIORAL_CONTROL_STANDARD_v1.3.md
+
+- Location: governance/standards/
+- Authority Level: Operational
+- Version: v1.3
+- Status: Active
+- Date Activated: 2026-02-22
+- Scope: UMB — Model Behavioral Control
+- Supersedes: UMB_MODEL_BEHAVIORAL_CONTROL_STANDARD_v1.2.md
+- Description: Enforces global one-step invariant, strict execution discipline, and deterministic interruption re-anchoring.
+
 END OF REGISTRY

@@ -177,3 +177,24 @@ Prevents execution-state ambiguity and post-interruption behavioral inconsistenc
 
 ---
 
+## ENTRY 008
+
+Date: 2026-02-22  
+Artifact: UMB_MODEL_BEHAVIORAL_CONTROL_STANDARD_v1.3.md  
+Version Change: v1.2 → v1.3  
+Authority Level: Operational  
+
+Change Summary:
+
+• Added Global Step-Invariant Rule  
+• Enforced one-step-per-response across all phases  
+• Restricted clarification loops  
+• Strengthened execution discipline during implementation  
+
+Impact Classification:
+
+Behavioral Control Hardening  
+
+Drift Mitigation:
+
+Eliminates multi-step roadmaps, speculative branching, and post-interruption behavioral inconsistency.

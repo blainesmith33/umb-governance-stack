@@ -151,3 +151,29 @@ Governance Expansion
 Drift Mitigation:
 
 Prevents fragmentation of multi-project funding strategy and enforces institutional coherence.
+
+---
+
+## ENTRY 007
+
+Date: 2026-02-22  
+Artifact: UMB_MODEL_BEHAVIORAL_CONTROL_STANDARD_v1.2.md  
+Version Change: v1.1 → v1.2  
+Authority Level: Operational  
+
+Change Summary:
+
+• Added Section 11 — Interruption Re-Anchor Rule  
+• Formalized mandatory phase declaration after idle or abrupt shift  
+• Enforced deterministic continuity following conversational breaks  
+
+Impact Classification:
+
+Behavioral Control Reinforcement  
+
+Drift Mitigation:
+
+Prevents execution-state ambiguity and post-interruption behavioral inconsistency.
+
+---
+

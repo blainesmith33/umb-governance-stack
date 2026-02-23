@@ -22,4 +22,19 @@ Last Updated: 2026-02-22
 
 ---
 
+## Standards — Operational
+
+### UMB_MODEL_BEHAVIORAL_CONTROL_STANDARD_v1.2.md
+
+- Location: governance/standards/
+- Authority Level: Operational
+- Version: v1.2
+- Status: Active
+- Date Activated: 2026-02-22
+- Scope: UMB — Model Behavioral Control
+- Supersedes: UMB_MODEL_BEHAVIORAL_CONTROL_STANDARD_v1.1.md
+- Description: Defines enforced behavioral protocol including explicit interruption re-anchor rule and strict execution posture control.
+
+---
+
 END OF REGISTRY

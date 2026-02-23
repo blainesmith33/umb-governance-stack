@@ -66,4 +66,34 @@ Notes:
 
 This unit formalizes the transition to ScopeCode-Sequence naming and UI ↔ filesystem correlation.
 
+GSLF-0005 (ScopeCode-Sequence Naming)
+
+Date: 2026-02-22
+Chat Role: GOV
+Artifacts:
+
+RAW: GSLF-0005__2026-02-22__GOV__RAW.md
+RECON: GSLF-0005__2026-02-22__GOV__RECON.md
+HANDOFF: GSLF-0005__2026-02-22__GOV__HANDOFF.md
+
+Status: Archived (Compliant)
+
+Notes:
+Lifecycle hardening and structural refinement unit.
+
+GSLF-0006 (ScopeCode-Sequence Naming)
+
+Date: 2026-02-22
+Chat Role: GOV
+Artifacts:
+
+RAW: GSLF-0006__2026-02-22__GOV__RAW.md
+RECON: GSLF-0006__2026-02-22__GOV__RECON.md
+HANDOFF: GSLF-0006__2026-02-22__GOV__HANDOFF.md
+
+Status: Archived (Compliant)
+
+Notes:
+Archive + Behavioral Control v1.3 activation.
+
 END OF INDEX

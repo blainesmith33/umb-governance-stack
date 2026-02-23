@@ -129,3 +129,25 @@ Drift Mitigation:
 
 Prevents accidental loss of UMB-relevant logic, eliminates informal chat leakage, and formalizes classification prior to archival or deletion.
 
+---
+
+## ENTRY 006
+
+Date: 2026-02-22
+Artifact: UMB_GRANT_STRATEGY_AND_LAB_FORMATION_ARCHITECTURE_v1.0.md
+Version Change: New (v1.0)
+Authority Level: Authoritative
+
+Change Summary:
+
+• Introduced binding Grant Strategy & Lab Formation Architecture
+• Established layered governance model (Spine / Institutional / Reviewer Layer)
+• Formalized lab formation as governance-bound structural integration
+
+Impact Classification:
+
+Governance Expansion
+
+Drift Mitigation:
+
+Prevents fragmentation of multi-project funding strategy and enforces institutional coherence.

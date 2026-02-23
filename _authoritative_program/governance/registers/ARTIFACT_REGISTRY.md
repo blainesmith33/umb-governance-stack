@@ -1,0 +1,25 @@
+# UMB ARTIFACT REGISTRY
+
+Authority Level: Operational (Registry Index)
+Scope: UMB — Cross-Project Governance Framework
+Status: Active
+Last Updated: 2026-02-22
+
+---
+
+## Standards — Authoritative
+
+### UMB_GRANT_STRATEGY_AND_LAB_FORMATION_ARCHITECTURE_v1.0.md
+
+- Location: governance/standards/
+- Authority Level: Authoritative
+- Version: v1.0
+- Status: Active
+- Date Activated: 2026-02-22
+- Scope: UMB — Grant Strategy & Lab Formation
+- Supersedes: None
+- Description: Defines binding architecture governing grant strategy, lab formation logic, multi-project funding coherence, and institutional governance integration.
+
+---
+
+END OF REGISTRY

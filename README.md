@@ -26,7 +26,7 @@ For ALIP, begin at `ai-lab-infrastructure-program/ALIP_PROGRAM_STATUS.md`, `CURR
 
 ## Relationship to blAIne and adjacent projects
 
-blAIne is the broader ecosystem direction; this repository holds a governance/infrastructure portfolio under that umbrella. KGI, PEIS, CICS, shared RAG, and Engineering RAG are separate repositories and are not automatically dependencies of the programs here. No completed integration across these workstreams is asserted by this README.
+blAIne is the broader ecosystem direction; this repository holds a governance/infrastructure portfolio under that umbrella. This repository also preserves earlier governance and infrastructure work that informed the broader blAIne direction; that historical lineage does not make every current workstream archival. KGI, PEIS, CICS, shared RAG, and Engineering RAG are separate repositories and are not automatically dependencies of the programs here. No completed integration across these workstreams is asserted by this README.
 
 ## Development approach
 
